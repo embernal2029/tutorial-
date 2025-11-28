@@ -1,0 +1,102 @@
+        body {
+          font-family: "Nunito", sans-serif;
+          margin: 0;
+          background-color: #e3cd9e;
+        }
+
+        header {
+          background-image: radial-gradient(#d8c18f, #c4a376, #a06b4b);
+          color: #6f644e;
+          padding: 1rem;
+          text-align: center;
+          text-shadow: 2px 2px 4px #000000;
+          font-weight: bold;
+          font-family: "Playwrite NZ Guides", cursive;
+        }
+
+        .navbar {
+           width: 100%;
+           background-color: #d8c18f;
+           overflow: auto;
+           border-bottom: 4px solid #c2ac7e;
+        }
+
+        .navbar a {
+           float: left;
+           padding: 16px;
+           color: rgb(255, 255, 255);
+           text-shadow: 2px 2px 5px rgb(54, 54, 54);
+           text-decoration: none;
+           font-size: 16px;
+           width: 16%;
+           text-align: center;              
+           font-family: 'Courier New', Courier, monospace;
+        }
+
+        .Home { background-color: #8d4134; }
+        .History { background-color: #a06b4b; }
+        .Landmarks { background-color: #6f644e; }
+        .Food { background-color: #929278; }
+        .Culture { background-color: #a06b4b; }
+
+        .navbar a.active {
+           background-color: #929278;  
+        }
+
+        .navbar a:hover {
+           background-color: #e3cd9e;
+        }
+
+        @media screen and (max-width: 500px) {
+            .navbar a {
+               float: none;
+               display: block;
+               width: 100%;
+               text-align: left;
+            }
+        }
+
+        .timeline {
+          position: relative;
+          max-width: 800px;
+          margin: 50px auto;
+          padding: 0 20px;
+        }
+
+        .timeline::after {
+          content: '';
+          position: absolute;
+          width: 4px;
+          background-color: #a06b4b;
+          top: 0;
+          bottom: 0;
+          left: 50%;
+          margin-left: -2px;
+        }
+
+        .timeline-event {
+          padding: 20px;
+          position: relative;
+          width: 50%;
+          box-sizing: border-box;
+        }
+
+        .timeline-event:nth-child(odd) { left: 0; }
+        .timeline-event:nth-child(even) { left: 50%; }
+
+        .timeline-event::before {
+          content: '';
+          position: absolute;
+          width: 20px;
+          height: 20px;
+          right: -10px;
+          background-color: #6f644e;
+          border: 4px solid #fff;
+          top: 20px;
+          border-radius: 50%;
+          z-index: 1;
+        }
+
+        .timeline-event:nth-child(even)::before {
+          left: -10px;
+        }

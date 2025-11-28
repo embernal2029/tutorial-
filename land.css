@@ -1,0 +1,89 @@
+body {
+            font-family: "Nunito", sans-serif;
+            margin: 0;
+            background-color: #e3cd9e;
+        }
+        header {
+            background-image: radial-gradient(#d8c18f, #c4a376, #a06b4b);
+            color: #6f644e;
+            padding: 1rem;
+            text-align: center;
+            text-shadow: 2px 2px 4px #000000;
+            font-weight: bold;
+            font-family: "Playwrite NZ Guides", cursive;
+        }
+        .navbar {
+            width: 100%;
+            background-color: #d8c18f;
+            overflow: auto;
+            border-bottom: 4px solid #c2ac7e;
+        }
+        .navbar a {
+            float: left;
+            padding: 16px;
+            color: rgb(255, 255, 255);
+            text-shadow: 2px 2px 5px rgb(54, 54, 54);
+            text-decoration: none;
+            font-size: 16px;
+            width: 16%;
+            text-align: center;
+            font-family: 'Courier New', Courier, monospace;
+        }
+        .Home { background-color: #8d4134; }
+        .History { background-color: #a06b4b; }
+        .Landmarks { background-color: #6f644e; }
+        .Food { background-color: #929278; }
+        .Culture { background-color: #a06b4b; }
+        .navbar a.active {
+            background-color: #929278;
+        }
+        .navbar a:hover {
+            background-color: #e3cd9e;
+        }
+        @media screen and (max-width: 500px) {
+            .navbar a {
+                float: none;
+                display: block;
+                width: 100%;
+                text-align: left;
+            }
+        }
+
+        .img-box {
+            overflow: hidden;
+            border-radius: 10px;
+        }
+        .img-box img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            transition: transform 0.4s ease, filter 0.4s ease;
+        }
+        .img-box:hover img {
+            transform: scale(1.1);
+            filter: brightness(70%);
+        }
+        .hover-text-side {
+            opacity: 0;
+            transform: translateX(-30px);
+            transition: all 0.5s ease;
+        }
+        .box-row {
+            background-color: #c4a376;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px #49382e;
+        }
+        .box-row:hover .hover-text-side {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        .hover-text-side h3 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+            color: #49382e;
+        }
+        .hover-text-side p {
+            font-size: 1rem;
+            color: #49382e;
+        }
